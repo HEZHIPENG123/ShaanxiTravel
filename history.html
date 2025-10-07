@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的家乡·陕西 - 陕西历史</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="brand-mark" aria-hidden="true">陕</div>
+                <div class="brand-text">
+                    <b>我的家乡·陕西</b>
+                    <p>古都之源 · 千年文脉</p>
+                </div>
+            </div>
+            <nav class="site-nav" aria-label="主导航">
+                <a class="nav-link" href="index.html">首页</a>
+                <a class="nav-link active" href="history.html">陕西历史</a>
+                <a class="nav-link" href="travel.html">陕西旅游</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page" id="content" tabindex="-1">
+        <h1>陕西历史</h1>
+        <p>陕西自古为王朝肇兴之地，被誉为“中华腹地、华夏根脉”。自西周立国，至秦汉大一统，又经历隋唐盛世，长安（今西安）作为古丝绸之路的起点，连接欧亚大陆的文明交流。</p>
+
+        <div class="quote">“周礼、秦制、汉风、唐韵”在此绵延千年，构筑中华文明的重要脊梁。</div>
+
+        <section class="media" style="margin-top:12px;">
+            <div class="media-visual">
+                <img class="img-ph" src="assets/images/history-qin.jpg" alt="周秦汉唐历史风貌">
+            </div>
+            <div class="media-body">
+                <h3>关中盆地 · 天府之国</h3>
+                <p class="muted">“四塞之固，秦之咽喉”。易守难攻的地理格局奠定建都之基。</p>
+                <p>渭河水系灌溉良田，周秦汉唐在此繁衍生息；礼制、文字、度量衡一以贯之，制度自此而昌明。</p>
+            </div>
+        </section>
+
+        <h2>时间脉络</h2>
+        <div class="timeline">
+            <div class="t-item">
+                <b>周（公元前1046年左右）</b>
+                <p>礼乐文明定型，宗法封建奠基，镐京与丰京坐落关中平原。</p>
+            </div>
+            <div class="t-item">
+                <b>秦（公元前221年）</b>
+                <p>始皇统一度量衡、书同文车同轨，陵寝兵马俑震撼世界。</p>
+            </div>
+            <div class="t-item">
+                <b>汉（公元前202年—公元220年）</b>
+                <p>汉武盛世，张骞通西域，丝绸之路纵横万里，长安为国际都会。</p>
+            </div>
+            <div class="t-item">
+                <b>唐（公元618—907年）</b>
+                <p>开放包容，诗酒风流。大明宫、曲江池畔映照盛唐气象。</p>
+            </div>
+        </div>
+
+        <h2>历史遗存</h2>
+        <ul class="feature-list">
+            <li><b>秦始皇帝陵及兵马俑坑</b>：大型地下军阵，展现秦制军备与工艺。</li>
+            <li><b>西汉阳陵</b>：汉景帝与王皇后合葬陵，出土文物丰富。</li>
+            <li><b>大雁塔/小雁塔</b>：佛教经藏胜地，见证中外文化交流。</li>
+            <li><b>明城墙与碑林</b>：城池格局完整，书法艺术荟萃。</li>
+        </ul>
+
+        <section class="two-col" style="margin-top:14px;">
+            <div>
+                <h3>制度与文化</h3>
+                <p>自周礼肇始到秦制定型，再到汉唐扩张，礼法并举、兼容并蓄，构成了中华文明的制度底色。</p>
+            </div>
+            <div>
+                <h3>丝路与交流</h3>
+                <p>长安城的坊市制度与多元市民生活，折射出世界性都会的繁荣与包容。</p>
+            </div>
+        </section>
+
+        <div class="back-links">
+            <a class="btn" href="index.html">返回首页</a>
+            <a class="btn secondary" href="travel.html">前往陕西旅游</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> 我的家乡·陕西 · 古都文化与时代新声</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // 页内可选：为时间轴项添加简单的进入动画
+        document.addEventListener('DOMContentLoaded', function() {
+            var items = document.querySelectorAll('.t-item');
+            items.forEach(function(el, i) {
+                el.style.animationDelay = (i * 0.08) + 's';
+                el.classList.add('reveal');
+            });
+        });
+    </script>
+</body>
+
+</html>

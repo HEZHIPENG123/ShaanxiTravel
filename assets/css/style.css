@@ -1,0 +1,662 @@
+/* 基础样式 */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: 'Noto Sans SC', system-ui, -apple-system, Segoe UI, Roboto, Arial, "PingFang SC", "Microsoft Yahei", sans-serif;
+    color: #1f2937;
+    background: #f8fafc;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+a {
+    color: #0ea5e9;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* 页眉与导航 */
+
+.site-header {
+    background: linear-gradient(90deg, #0ea5e9 0%, #6366f1 100%);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-mark {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    background: rgba(255, 255, 255, .2);
+}
+
+.brand-text b {
+    font-size: 18px;
+    display: block;
+}
+
+.brand-text p {
+    margin: 0;
+    font-size: 12px;
+    opacity: .9;
+}
+
+.site-nav {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-link {
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    background: rgba(255, 255, 255, .15);
+    text-decoration: none;
+}
+
+.nav-link.active {
+    background: rgba(255, 255, 255, .25);
+}
+
+
+/* 轮播 */
+
+.carousel {
+    position: relative;
+    overflow: hidden;
+    height: 420px;
+    background: #111827;
+    color: #fff;
+}
+
+.carousel-track {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity .6s ease;
+}
+
+.slide.is-active {
+    opacity: 1;
+}
+
+.slide-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(.8);
+}
+
+.slide-caption {
+    position: absolute;
+    left: 6%;
+    bottom: 10%;
+    max-width: 560px;
+}
+
+.slide-caption h2 {
+    margin: 0 0 6px;
+    font-size: 40px;
+}
+
+.slide-caption p {
+    margin: 0;
+    font-size: 16px;
+    opacity: .95;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border-radius: 999px;
+    border: none;
+    background: rgba(255, 255, 255, .22);
+    color: #fff;
+    font-size: 26px;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    backdrop-filter: blur(2px);
+}
+
+.carousel-btn:hover {
+    background: rgba(255, 255, 255, .34);
+}
+
+.carousel-btn.prev {
+    left: 12px;
+}
+
+.carousel-btn.next {
+    right: 12px;
+}
+
+.carousel-dots {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 12px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    border: 2px solid rgba(255, 255, 255, .8);
+    background: transparent;
+    cursor: pointer;
+}
+
+.dot.is-active,
+.dot:hover {
+    background: #fff;
+}
+
+
+/* 幻灯背景（纯CSS渐变占位，可替换为图片） */
+
+.bg-qinshihuang {
+    background-image: url("../images/hero-bingmayong.jpg");
+}
+
+.bg-bingmayong {
+    background-image: url("../images/hero-bingmayong.jpg");
+}
+
+.bg-huashan {
+    background-image: url("../images/hero-huashan.jpg");
+}
+
+
+/* 首页内容 */
+
+.home-content {
+    padding: 40px 0 60px;
+}
+
+.intro {
+    background: #fff;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(2, 6, 23, .06);
+}
+
+.intro h2 {
+    margin-top: 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.card {
+    background: #fff;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(2, 6, 23, .06);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #0ea5e9, #6366f1);
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    opacity: .92;
+    text-decoration: none;
+}
+
+.btn.secondary {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+
+/* 页面通用 */
+
+.page {
+    padding: 32px 0 64px;
+}
+
+.feature-list {
+    background: #fff;
+    padding: 16px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 24px rgba(2, 6, 23, .06);
+}
+
+.feature-list li {
+    margin: 10px 0;
+}
+
+.back-links {
+    margin-top: 16px;
+    display: flex;
+    gap: 12px;
+}
+
+
+/* 时间轴 */
+
+.timeline {
+    display: grid;
+    gap: 14px;
+    margin: 12px 0 20px;
+}
+
+.t-item {
+    background: #fff;
+    padding: 14px 16px;
+    border-left: 4px solid #6366f1;
+    border-radius: 10px;
+    box-shadow: 0 6px 24px rgba(2, 6, 23, .06);
+    opacity: 0;
+    transform: translateY(6px);
+}
+
+.t-item.reveal {
+    animation: rise .5s ease forwards;
+}
+
+@keyframes rise {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 旅游页 */
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.poi {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(2, 6, 23, .06);
+}
+
+.poi h3 {
+    margin: 12px 12px 6px;
+}
+
+.poi p {
+    margin: 0 12px 14px;
+    color: #475569;
+}
+
+.poi-cover {
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+}
+
+.cover-huashan {
+    background-image: linear-gradient(120deg, #06b6d4, #8b5cf6);
+}
+
+.cover-hukou {
+    background-image: linear-gradient(120deg, #ef4444, #f59e0b);
+}
+
+.cover-citywall {
+    background-image: linear-gradient(120deg, #22c55e, #0ea5e9);
+}
+
+.cover-terracotta {
+    background-image: linear-gradient(120deg, #6366f1, #f43f5e);
+}
+
+
+/* 页脚 */
+
+.site-footer {
+    background: #0b1220;
+    color: #cbd5e1;
+}
+
+.footer-inner {
+    padding: 20px 0;
+    text-align: center;
+}
+
+.small {
+    font-size: 12px;
+    opacity: .8;
+}
+
+
+/* 响应式 */
+
+@media (max-width: 960px) {
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 680px) {
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    .carousel {
+        height: 320px;
+    }
+    .slide-caption h2 {
+        font-size: 28px;
+    }
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* 轻量化主题覆盖（更简约更清爽） */
+
+body {
+    background: #ffffff;
+    color: #0f172a;
+    line-height: 1.7;
+}
+
+.site-header {
+    background: #ffffff;
+    color: #0f172a;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.brand-mark {
+    background: #e7edf8;
+    color: #1e3a8a;
+}
+
+.nav-link {
+    color: #0f172a;
+}
+
+.nav-link:hover {
+    background: #f3f4f6;
+}
+
+.nav-link.active {
+    background: #eef2ff;
+    color: #1e40af;
+}
+
+.carousel {
+    height: 380px;
+    background: #0b1220;
+}
+
+.carousel-btn {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255, 255, 255, .5);
+    background: rgba(17, 24, 39, .4);
+    font-size: 22px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+}
+
+.intro {
+    padding: 18px 20px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: none;
+}
+
+.card {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+.btn {
+    background: #1f6feb;
+}
+
+.feature-list {
+    border: 1px solid #e5e7eb;
+    box-shadow: none;
+}
+
+.t-item {
+    border-left: 3px solid #64748b;
+    border: 1px solid #e5e7eb;
+    box-shadow: none;
+    border-radius: 8px;
+}
+
+.poi {
+    border: 1px solid #e5e7eb;
+    box-shadow: none;
+    border-radius: 10px;
+}
+
+.cover-huashan {
+    background-image: url("../images/hero-huashan.jpg");
+}
+
+.cover-hukou {
+    background-image: url("../images/hukou.jpg");
+}
+
+.cover-citywall {
+    background-image: url("../images/citywall.jpg");
+}
+
+.cover-terracotta {
+    background-image: url("../images/terracotta.jpg");
+}
+
+
+/* 图文混排与展示组件 */
+
+.section-title {
+    font-size: 22px;
+    margin: 20px 0 10px;
+    color: #0f172a;
+}
+
+.muted {
+    color: #64748b;
+}
+
+.media {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 16px;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.media.reverse {
+    grid-template-columns: 1fr 1.2fr;
+}
+
+.media .media-visual {
+    width: 100%;
+}
+
+.media img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.media .media-body h3 {
+    margin: 0 0 6px;
+}
+
+.media .media-body p {
+    margin: 0;
+    color: #475569;
+}
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.gallery .ph {
+    width: 100%;
+    height: 120px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    background-size: cover;
+    background-position: center;
+}
+
+.ph-a {
+    background-image: url("assets/images/gallery-1.jpg");
+}
+
+.ph-b {
+    background-image: url("assets/images/gallery-2.jpg");
+}
+
+.ph-c {
+    background-image: url("assets/images/gallery-3.jpg");
+}
+
+.ph-d {
+    background-image: url("assets/images/gallery-4.jpg");
+}
+
+.chip {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+    font-size: 12px;
+}
+
+.quote {
+    border-left: 3px solid #cbd5e1;
+    padding: 8px 12px;
+    margin: 10px 0;
+    color: #334155;
+    background: #f8fafc;
+    border-radius: 6px;
+}
+
+.img-ph {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    background-size: cover;
+    background-position: center;
+}
+
+.img-qin {
+    background-image: url("assets/images/impression-qin.jpg");
+}
+
+.img-hua {
+    background-image: url("assets/images/impression-qinling.jpg");
+}
+
+.img-food {
+    background-image: url("assets/images/travel-food.jpg");
+}
+
+@media (max-width: 860px) {
+    .media,
+    .media.reverse {
+        grid-template-columns: 1fr;
+    }
+    .two-col {
+        grid-template-columns: 1fr;
+    }
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

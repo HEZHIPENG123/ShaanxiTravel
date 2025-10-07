@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的家乡·陕西 - 首页</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- 页眉 -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="brand-mark" aria-hidden="true">陕</div>
+                <div class="brand-text">
+                    <b>我的家乡·陕西</b>
+                    <p>古都之源 · 千年文脉</p>
+                </div>
+            </div>
+            <!-- 导航栏 -->
+            <nav class="site-nav" aria-label="主导航">
+                <a class="nav-link active" href="index.html">首页</a>
+                <a class="nav-link" href="history.html">陕西历史</a>
+                <a class="nav-link" href="travel.html">陕西旅游</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 轮播图 -->
+    <section class="carousel" aria-label="图片轮播">
+        <button class="carousel-btn prev" aria-label="上一张" data-action="prev">‹</button>
+        <button class="carousel-btn next" aria-label="下一张" data-action="next">›</button>
+
+        <div class="carousel-track">
+            <div class="slide is-active" role="group" aria-roledescription="slide" aria-label="1 / 3">
+                <img class="slide-img" src="assets/images/hero-changan.jpg" alt="长安古都风貌">
+                <div class="slide-caption">
+                    <h2>秦风唐韵</h2>
+                    <p>从咸阳到长安，十三朝古都沉淀千年荣耀。</p>
+                </div>
+            </div>
+            <div class="slide" role="group" aria-roledescription="slide" aria-label="2 / 3">
+                <img class="slide-img" src="assets/images/hero-bingmayong.jpg" alt="兵马俑壮观全景">
+                <div class="slide-caption">
+                    <h2>兵马俑</h2>
+                    <p>“世界第八大奇迹”，见证大一统帝国之气象。</p>
+                </div>
+            </div>
+            <div class="slide" role="group" aria-roledescription="slide" aria-label="3 / 3">
+                <img class="slide-img" src="assets/images/hero-huashan.jpg" alt="华山云海与山脊">
+                <div class="slide-caption">
+                    <h2>华山峻极</h2>
+                    <p>奇险天下第一山，云海松风共鸣于太华之巅。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-dots" role="tablist" aria-label="选择轮播页">
+            <button class="dot is-active" role="tab" aria-selected="true" aria-controls="slide-1" data-index="0"></button>
+            <button class="dot" role="tab" aria-selected="false" aria-controls="slide-2" data-index="1"></button>
+            <button class="dot" role="tab" aria-selected="false" aria-controls="slide-3" data-index="2"></button>
+        </div>
+    </section>
+
+    <!-- 内容 -->
+    <main class="container home-content" id="content" tabindex="-1">
+        <section class="intro">
+            <h2>欢迎来到陕西</h2>
+            <p>
+                陕西，位于中国西北内陆腹地，黄河中游。这里是中华文明重要发祥地之一， 历史上曾有周、秦、汉、唐等十三个王朝在此建都。厚重的历史、壮美的山河、 质朴的秦腔与热辣的美食，共同构成了独特的三秦风貌。
+            </p>
+        </section>
+
+        <section class="cards">
+            <article class="card">
+                <h3>走进历史</h3>
+                <p>从周礼到丝路，追寻长安古道与帝都文脉。</p>
+                <a class="btn" href="history.html">了解陕西历史</a>
+            </article>
+            <article class="card">
+                <h3>畅游三秦</h3>
+                <p>华山、壶口、秦岭、城墙，山河与城的壮阔交响。</p>
+                <a class="btn" href="travel.html">发现陕西风景</a>
+            </article>
+            <article class="card">
+                <h3>舌尖上的陕西</h3>
+                <p>biángbiáng面、肉夹馍、凉皮… 一口入魂的市井烟火。</p>
+                <a class="btn" href="travel.html#food">探索地道美味</a>
+            </article>
+        </section>
+
+        <h2 class="section-title">三秦印象</h2>
+        <section class="media">
+            <div class="media-visual">
+                <img class="img-ph" src="assets/images/impression-qin.jpg" alt="陕西历史文物与城市风貌">
+            </div>
+            <div class="media-body">
+                <h3>古都长安 · 文脉绵延</h3>
+                <p class="muted">“关中自古帝王都”。城郭街巷之间，沉淀着周秦汉唐的制度与风雅。</p>
+                <p>从青铜礼器到唐三彩，从隋唐大运河到丝绸之路的驼铃，陕西见证了中国与世界的双向奔赴。</p>
+                <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap;">
+                    <span class="chip">十三朝古都</span>
+                    <span class="chip">丝路起点</span>
+                    <span class="chip">碑林书法</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="media reverse" style="margin-top:14px;">
+            <div class="media-body">
+                <h3>秦岭之南北 · 自然分界</h3>
+                <p class="muted">南北气候与物候在此交汇，滋养出丰富的物种与饮食文化。</p>
+                <p>踏入秦岭腹地，云杉与箭竹相间；走向渭北塬地，黄土层层叠叠，塑造独特的窑洞人居与梯田风貌。</p>
+            </div>
+            <div class="media-visual">
+                <img class="img-ph" src="assets/images/impression-qinling.jpg" alt="秦岭自然风光">
+            </div>
+        </section>
+
+        <h2 class="section-title">风物掠影</h2>
+        <div class="gallery" aria-label="图片集">
+            <img src="assets/images/gallery-1.jpg" alt="陕西风物一">
+            <img src="assets/images/gallery-2.jpg" alt="陕西风物二">
+            <img src="assets/images/gallery-3.jpg" alt="陕西风物三">
+            <img src="assets/images/gallery-4.jpg" alt="陕西风物四">
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> 我的家乡·陕西 · Made with <span aria-hidden="true">❤</span></p>
+            <p class="small">本网站为学习用途的静态页面示例。</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
